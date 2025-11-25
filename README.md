@@ -595,6 +595,7 @@ A GitHub conflict is when people make changes to the same area or line in a file
   - [Arsenic](https://github.com/Arsenic-ATG)
   - [Arshdeep Singh](https://github.com/Arshdeep-0509)
   - [Arsheel](https://github.com/arsheelsheikh)
+  - [Arsiya Tasleem](https://github.com/ArsiyaTasleem90250)
   - [Arslaan Shaikh](https://github.com/s-arslaan)
   - [Arthur Saito](https://github.com/ArthurDotSaito)
   - [Arti Awasthi](https://github.com/nbkju9b)
